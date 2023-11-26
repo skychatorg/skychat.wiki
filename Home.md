@@ -12,5 +12,3 @@ Follow a tutorial to write a plugin, step by step
 
 ### [Available Plugin Hooks](https://github.com/skychatorg/skychat/wiki/SkyChat-Plugin-Hooks-Documentation)
 Explore the hooks available for `RoomPlugin` and `GlobalPlugin` to interact with SkyChat events and actions.
-
-**Note**: Replace the placeholders in the links with actual URLs for web-based documentation integration.
