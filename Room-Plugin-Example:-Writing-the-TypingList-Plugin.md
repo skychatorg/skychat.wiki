@@ -86,6 +86,3 @@ This guide provides a step-by-step process to develop the `TypingListPlugin`, a 
   - When users start and stop typing.
   - When users join or leave the room.
   - When the typing list is cleared by an operator.
-
-## Conclusion
-The `TypingListPlugin` serves as a practical example of how to develop responsive and interactive plugins for SkyChat. By understanding and following the steps outlined in this guide, developers can gain insights into the plugin creation process, which can be applied to the development of other custom plugins. This guide exemplifies key aspects of plugin development, including handling user interactions, responding to room events, and managing state within a plugin, making it a valuable reference for creating diverse and functional plugins in SkyChat.
