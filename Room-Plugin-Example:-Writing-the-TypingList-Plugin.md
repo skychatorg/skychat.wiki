@@ -1,7 +1,7 @@
 # Room Plugin Example: Writing the TypingList Plugin
 
 ## Overview
-This guide provides a step-by-step process to develop the `TypingListPlugin`, a room-specific plugin for the SkyChat application. This plugin tracks and manages the list of users currently typing in a chat room.
+This guide provides a step-by-step process to develop the [`TypingListPlugin`](https://github.com/skychatorg/skychat/blob/master/app/server/plugins/core/room/TypingListPlugin.ts), a room-specific plugin for the SkyChat application. This plugin tracks and manages the list of users currently typing in a chat room.
 
 ## Step-by-Step Guide
 
@@ -86,3 +86,6 @@ This guide provides a step-by-step process to develop the `TypingListPlugin`, a 
   - When users start and stop typing.
   - When users join or leave the room.
   - When the typing list is cleared by an operator.
+
+
+[See the full source code of the `TypingList` plugin](https://github.com/skychatorg/skychat/blob/master/app/server/plugins/core/room/TypingListPlugin.ts)
