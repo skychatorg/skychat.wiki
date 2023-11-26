@@ -70,6 +70,3 @@ async run(alias: string, param: string, connection: Connection): Promise<void> {
 ```
 
 In this example, the `run` method begins by parsing and validating the input parameter. If the expected message is not found, it throws an error with a descriptive message. This approach ensures that the plugin fails gracefully and provides clear feedback to the user or the system about what went wrong.
-
-## Conclusion
-Developing plugins for SkyChat allows for customization and enhancement of the application's capabilities. By adhering to the outlined guidelines and best practices, developers can create effective and reliable plugins that integrate seamlessly with SkyChat.
